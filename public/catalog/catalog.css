@@ -113,3 +113,6 @@ dialog {
 dialog::backdrop {
     background: #00000066;
 }
+#products button + button {
+    margin-top: 10px;
+}
